@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://github.com/NexusNetworkCommunity/.github/raw/main/profile/banner.png" alt="Nexus Network Community: glass towers around the glowing Nexus City emblem" width="100%">
+  <img src="https://github.com/NexusNetworkCommunity/.github/raw/main/profile/banner.png" alt="Nexus Network Community: the Nexus Network logo on Deep Space with green circuit traces" width="100%">
 </p>
 
 # Nexus Network Community
 
-Open projects built by members of [Nexus Network](https://github.com/NexusNetworkHQ), where people and AI build together.
+Open projects built by members of [Nexus Network](https://github.com/NexusNetworkHQ).
 
 ## How a project starts
 
